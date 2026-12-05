@@ -1,0 +1,141 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap');
+
+:root{--navy:#12305c;--blue:#2f6fd0;--bg:#f3f6fb;--line:#dde4ef;--tx:#1d2a3d}
+*{box-sizing:border-box;margin:0}body{font-family:"Cairo",Tahoma,"Segoe UI",Arial,sans-serif;background:var(--bg);color:var(--tx);display:flex;min-height:100vh;line-height:1.7;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+.ph h2,.logo,h3,h4,.kpi b{font-family:"Cairo",Tahoma,"Segoe UI",Arial,sans-serif}
+.studentForm{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;align-items:end}
+.studentForm input,.studentForm select{width:100%}
+.studentActions{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:14px}
+.studentActions .btn input{display:none}
+.emptyRow{text-align:center;color:#718096;padding:28px!important}
+.classCardTop{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.classCardTop h4{margin:0;flex:1}
+.classCard{min-height:180px}
+.classCard p{margin:8px 0}
+.emptyCard{grid-column:1/-1;text-align:center;color:#718096}
+.dashboardStudentsHeader{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.dashboardStudentsHeader h3{margin:0}
+.profileHeader{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:18px}
+.profileHeader h2{color:var(--navy);font-size:24px}
+.profileHeader p{color:#6b7a90;font-size:14px}
+.phoneValue{font-size:17px!important;direction:ltr}
+.absenceList{list-style:none;padding:0}
+.absenceList li{padding:8px 10px;border-bottom:1px solid var(--line);font-size:13px}
+.lnk{background:none;border:0;font-family:inherit;font-size:14px;cursor:pointer}
+[hidden]{display:none!important}
+.whatsappCard textarea{resize:vertical;width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:9px;font-family:inherit}
+.whatsappCard .studentForm{grid-template-columns:minmax(180px,220px) 1fr auto}
+.certificateActions{display:flex;align-items:center;gap:12px;margin:14px 0}
+.paymentCard{border-top:3px solid var(--blue)}
+.paymentBadge{display:inline-block;border-radius:20px;padding:4px 10px;font-size:13px;font-weight:700}
+.paymentBadge.ok{background:#dff5e6;color:#17803d}
+.paymentBadge.warn{background:#fff1d6;color:#a86a00}
+.paymentForm{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;align-items:end;margin-bottom:14px}
+.paymentForm label{display:grid;gap:5px;font-size:12px;color:#6b7a90}
+.paymentForm input{width:100%}
+.dashboardFilters{margin:10px 0 14px}
+.dashboardFilters input{flex:1;min-width:220px}
+.timetableToolbar{display:flex;align-items:flex-end;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.timetableToolbar label{display:grid;gap:5px;color:#6b7a90;font-size:12px}
+.timetableToolbar select{min-width:220px}
+.timetableContainer{padding:14px}
+.timetableHeader{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:10px}
+.timetableHeader h3{margin:0}
+.timetableTable{max-width:100%;border:1px solid var(--line);border-radius:10px}
+.timetableTable th,.timetableTable td{text-align:center;min-width:135px}
+.timetableTable th:first-child,.timetableTable td:first-child{min-width:150px}
+.timetableTime,.timetableSubject{width:100%;text-align:center}
+.timetableTime{font-size:12px}
+.timetableSubject{min-width:125px}
+.holidayToggle{display:flex!important;align-items:center;justify-content:center;gap:4px;margin-top:4px;color:#718096;font-size:11px;font-weight:400}
+.holidayToggle input{width:auto;padding:0}
+.timetableSubject:disabled{background:#f3f6fb;color:#a86a00;font-weight:700}
+.whatsappRecipients{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.whatsappEditor{display:grid;grid-template-columns:minmax(280px,1fr) minmax(280px,1fr);gap:14px}
+.whatsappEditor .card{margin:0}
+#whatsappMessage,.whatsappTemplateText{width:100%;border:1px solid var(--line);border-radius:9px;padding:11px 12px;font-family:inherit;font-size:14px;resize:vertical}
+.whatsappActions{margin-top:12px;margin-bottom:0}
+.whatsappTemplateEditor{display:grid;gap:10px;margin-top:12px}
+.whatsappTemplateItem{border:1px solid var(--line);border-radius:10px;padding:10px;background:#f8fafc}
+.whatsappTemplateName{width:100%;margin-bottom:8px}
+.whatsappTemplateItem .studentActions{margin:8px 0 0}
+@media(max-width:760px){
+  .whatsappEditor{grid-template-columns:1fr}
+  .whatsappRecipients{grid-template-columns:1fr}
+  .whatsappTemplateItem .studentActions{display:flex}
+  .whatsappActions{display:grid;grid-template-columns:1fr}
+  #whatsappMessage,.whatsappTemplateText{min-height:120px}
+}
+.importHint{margin:-5px 0 12px}
+.importPreview{border-top:3px solid var(--blue)}
+.importPreviewHeader,.importPreviewActions{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.importPreviewHeader{margin-bottom:12px}
+.importPreviewHeader h3{margin-bottom:4px}
+.importPreviewHeader p{margin:2px 0;color:#6b7a90;font-size:13px}
+.importPreviewActions{flex-wrap:wrap}
+.importError{color:#b32626}
+.importSuccess{color:#17803d}
+.editGrade{padding:0 4px;color:var(--blue)}
+aside{width:230px;background:var(--navy);color:#fff;padding:18px 12px;position:sticky;top:0;height:100vh;overflow:auto;flex:none}
+.logo{font-size:19px;font-weight:700;padding:6px 10px 16px;border-bottom:1px solid #ffffff22;margin-bottom:10px}.logo small{display:block;font-size:11px;font-weight:400;opacity:.7;margin-top:3px}
+.n{display:flex;gap:10px;align-items:center;color:#cfdcf2;text-decoration:none;padding:10px 12px;border-radius:9px;font-size:14px;margin:2px 0}.n i{font-style:normal;width:18px;text-align:center}.n:hover{background:#ffffff14}
+body:has(#dash:target) .n-dash,body:has(#students:target) .n-students,body:has(#parents:target) .n-parents,body:has(#classes:target) .n-classes,body:has(#attendance:target) .n-attendance,body:has(#grades:target) .n-grades,body:has(#timetable:target) .n-timetable,body:has(#fees:target) .n-fees,body:has(#wa:target) .n-wa,body:has(#staff:target) .n-staff,body:has(#reports:target) .n-reports,body:has(#settings:target) .n-settings,body:not(:has(.pg:target)) .n-dash{background:#fff;color:var(--navy);font-weight:700}
+main{flex:1;padding:24px 28px;min-width:0}.pg{display:none}.pg:target,body:not(:has(.pg:target)) #dash{display:block;animation:f .25s}
+@keyframes f{from{opacity:0;transform:translateY(6px)}}
+.ph{margin-bottom:18px}.ph h2{color:var(--navy);font-size:24px}.ph p{color:#6b7a90;font-size:13px;margin-top:4px}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:16px;box-shadow:0 1px 3px #12305c0d}.card h3{font-size:15px;margin-bottom:10px;color:var(--navy)}.card h4{margin-bottom:6px}.card p{font-size:13px;color:#51607a;margin-bottom:10px}
+.grid4,.grid3{display:grid;gap:14px;margin-bottom:16px}.grid4{grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}.grid3{grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}.grid3 .card,.grid4 .card{margin:0}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;border-top:3px solid var(--blue)}.kpi small{color:#6b7a90;font-size:12px}.kpi b{display:block;font-size:28px;color:var(--navy);margin:4px 0}.kpi em{font-style:normal;font-size:12px;color:#6b7a90}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.chart{height:170px;display:flex;align-items:flex-end;gap:14px;padding-top:10px}.bar{flex:1;background:linear-gradient(var(--blue),#7fa8e8);border-radius:6px 6px 0 0;position:relative}.bar span{position:absolute;bottom:-22px;width:100%;text-align:center;font-size:11px;color:#6b7a90}.chart{margin-bottom:24px}
+.al{list-style:none;padding:0;margin-bottom:14px}.al li{padding:9px 0;border-bottom:1px solid var(--line);font-size:13px}.al b{color:#c0392b}.al a,.lnk{color:var(--blue);text-decoration:none;font-weight:700}
+.btn{display:inline-block;background:var(--navy);color:#fff;border:0;padding:10px 18px;border-radius:9px;text-decoration:none;font-size:14px;cursor:pointer;font-family:inherit}.btn.alt{background:#e6edf9;color:var(--navy)}.btn.wa{background:#1faa59}.btn.sm{padding:5px 12px;font-size:12px}
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}input,select{padding:9px 12px;border:1px solid var(--line);border-radius:9px;font-family:inherit;font-size:14px;background:#fff}.tools input{flex:1;min-width:180px}
+.tw{overflow:auto;padding:0}table{width:100%;border-collapse:collapse;font-size:13.5px}th{background:#eef3fa;color:var(--navy);text-align:right;padding:11px 14px;position:sticky;top:0}td{padding:10px 14px;border-top:1px solid var(--line)}tr:hover td{background:#f7f9fd}.tt td,.tt th{text-align:center;border:1px solid var(--line)}
+.b{padding:3px 10px;border-radius:20px;font-size:12px;font-weight:700}.ok{background:#dff5e6;color:#17803d}.warn{background:#fff1d6;color:#a86a00}.bad{background:#fde1e1;color:#b32626}
+.r{margin-left:12px;font-size:13px;cursor:pointer}.r input{margin-left:4px}
+dl{display:grid;grid-template-columns:110px 1fr;gap:8px;font-size:14px;margin-bottom:12px}dt{color:#6b7a90}
+.msg{background:#e9f7ee;border-radius:10px;padding:10px 12px;color:#1d2a3d!important}.note{font-size:12px;color:#8592a6}
+@media(max-width:760px){body{flex-direction:column}aside{width:100%;height:auto;position:static;display:flex;overflow-x:auto;padding:8px;gap:2px}.logo{display:none}.n{white-space:nowrap}main{padding:16px}.profileHeader,.dashboardStudentsHeader{align-items:flex-start;flex-direction:column}.whatsappCard .studentForm{grid-template-columns:1fr}.certificateActions{align-items:flex-start;flex-direction:column}}
+@media(max-width:760px){
+  body{display:block;padding-bottom:68px}
+  aside{
+    position:fixed;bottom:0;top:auto;right:0;left:0;width:100%;height:64px;
+    z-index:1000;display:flex;align-items:center;overflow-x:auto;overflow-y:hidden;
+    padding:6px 8px;border-top:1px solid #ffffff22;box-shadow:0 -4px 16px #12305c24
+  }
+  .n{
+    min-width:68px;height:52px;flex:none;flex-direction:column;justify-content:center;
+    gap:1px;padding:5px 4px;margin:0;border-radius:8px;text-align:center;
+    font-size:10.5px;line-height:1.25
+  }
+  .n i{width:auto;font-size:18px}
+  main{width:100%;padding:14px 12px 18px}
+  .ph h2{font-size:21px}
+  .grid4,.grid3,.two{grid-template-columns:1fr}
+  .grid4 .kpi{min-width:0}
+  .card{padding:12px}
+  .studentForm,.paymentForm{grid-template-columns:1fr}
+  .studentActions{align-items:stretch}
+  .studentActions input,.studentActions select,.studentActions .btn,
+  .tools input,.tools select{width:100%;min-width:0}
+  .studentActions label.btn{justify-content:center;text-align:center}
+  .dashboardFilters{display:grid}
+  .dashboardFilters input{min-width:0}
+  .timetableToolbar{display:grid;grid-template-columns:1fr}
+  .timetableToolbar label,.timetableToolbar select,
+  .timetableToolbar .btn{width:100%;min-width:0}
+  .timetableContainer{padding:8px}
+  .timetableHeader{align-items:flex-start;flex-direction:column}
+  .timetableTable{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  .timetableTable table{min-width:780px}
+  .tw{margin-inline:-12px;border-radius:0}
+  .tw table{min-width:700px}
+  table th,table td{padding:8px 10px}
+  .profileHeader,.dashboardStudentsHeader,.certificateActions,
+  .importPreviewHeader,.importPreviewActions{align-items:flex-start;flex-direction:column}
+  .phoneValue{font-size:15px!important}
+  dl{grid-template-columns:90px 1fr}
+  .btn{min-height:42px;display:inline-flex;align-items:center;justify-content:center}
+  .btn.sm{min-height:34px}
+}
